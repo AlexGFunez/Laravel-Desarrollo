@@ -19,6 +19,8 @@ return new class extends Migration
             $table->string('Correo')->unique;
             $table->integer('Edad');
 
+            
+            $table->foreignId('Faculty_id')->constrained()->onDelete('cascade');
             $table->timestamps();
         });
     }
